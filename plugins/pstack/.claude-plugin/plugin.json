@@ -1,7 +1,7 @@
 {
   "name": "pstack",
-  "version": "2026.1123.0",
-  "description": "pstack by Lauren Tan (poteto), packaged for Claude Code, Codex, and Hermes. Upstream 0.15.46 (7a58391), synced weekly.",
+  "version": "2026.1130.0",
+  "description": "pstack by Lauren Tan (poteto), packaged for Claude Code, Codex, and Hermes. Upstream 0.15.49 (4d5593e), synced weekly.",
   "author": {
     "name": "Jumpis",
     "url": "https://github.com/Jumpis"
