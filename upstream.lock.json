@@ -1,9 +1,9 @@
 {
   "repo": "https://github.com/cursor/plugins",
   "path": "harness/pstack/claude-code",
-  "commit": "4d5593ed7f5d978ab643800443aad3d8c131d289",
-  "tree": "498a0889d4410d2cf222a63dcd31c7376fe64b81",
-  "upstream_version": "0.15.49",
+  "commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+  "tree": "345e9e6a7408d5ef3c5467b141ca678be1854231",
+  "upstream_version": "0.15.51",
   "last_upstream_change": null,
-  "synced_at": "2026-11-30"
+  "synced_at": "2026-12-07"
 }

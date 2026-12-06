@@ -9,8 +9,8 @@
     {
       "name": "pstack",
       "source": "./plugins/pstack",
-      "description": "pstack 0.15.49 by Lauren Tan (poteto), jum-pstack build.",
-      "version": "2026.1130.0"
+      "description": "pstack 0.15.51 by Lauren Tan (poteto), jum-pstack build.",
+      "version": "2026.1207.0"
     }
   ]
 }
